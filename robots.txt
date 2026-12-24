@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /estadisticas.html
+Sitemap: https://malabo1990.github.io/cartel-navidad-2027/sitemap.xml
